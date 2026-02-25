@@ -36,3 +36,16 @@ fcam random.bin example.png 512
 ### Result
 
 ![Example showing fCam's output on random noise](example.png)
+
+## Web Version
+
+An interactive web version of `fCam` is also available in the `web/` directory. It accurately replicates the behavior of the Rust CLI tool entirely in your browser using JavaScript and the HTML `<canvas>` API.
+
+### Usage
+
+1. Open `web/index.html` in any modern web browser.
+2. Click **Choose File** to upload your raw binary file.
+3. Enter the desired **Image Size** (width and height).
+4. Optionally toggle `--loop-y` for row-major pixel rendering.
+5. Click **Generate Image** to view the output instantly without the need for an external server.
+6. Click **Download Image** to save the generated PNG.

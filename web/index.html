@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fCam Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>fCam</h1>
+            <p>Convert raw binary streams into PNG images instantly.</p>
+        </header>
+
+        <main class="glass-panel">
+            <div class="controls">
+                <div class="input-group">
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="inputType" value="file" checked> File Upload
+                        </label>
+                        <label>
+                            <input type="radio" name="inputType" value="hex"> Hex Input
+                        </label>
+                    </div>
+                </div>
+
+                <div class="input-group" id="fileInputGroup">
+                    <label for="fileInput">Raw Binary File</label>
+                    <input type="file" id="fileInput" accept="*/*">
+                </div>
+
+                <div class="input-group hidden" id="hexInputGroup">
+                    <label for="hexInput">Hexadecimal Code</label>
+                    <textarea id="hexInput" placeholder="e.g. FF 00 AA or ff00aa" rows="3"></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="sizeInput">Image Size (pixels)</label>
+                    <input type="number" id="sizeInput" min="1" value="512">
+                </div>
+
+                <div class="input-group checkbox-group">
+                    <label class="toggle">
+                        <input type="checkbox" id="loopYInput">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="toggle-label">--loop-y (Row-major order)</span>
+                </div>
+
+                <button id="generateBtn" class="primary-btn">Generate Image</button>
+            </div>
+
+            <div class="preview-area">
+                <canvas id="canvas"></canvas>
+                <div id="status" class="status-msg">Upload a file and click Generate</div>
+            </div>
+
+            <button id="downloadBtn" class="secondary-btn hidden">Download Image</button>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
