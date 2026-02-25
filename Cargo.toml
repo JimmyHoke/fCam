@@ -1,7 +1,13 @@
 [package]
 name = "fcam"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
+description = "Convert binary files to images."
+documentation = "https://github.com/JimmyHoke/fcam"
+readme = "README.md"
+homepage = "https://jimmyhoke.net/software"
+license = "MIT"
+exclude = ["/web"]
 
 [dependencies]
 image = "0.25.9"
